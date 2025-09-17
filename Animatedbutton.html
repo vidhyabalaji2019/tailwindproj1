@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tailwind Animated Buttons</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Heroicons -->
+  <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body class="flex items-center justify-center min-h-screen bg-gray-100">
+
+  <div class="space-x-4">
+    <!-- Scale Button -->
+    <button class="flex items-center gap-2 px-6 py-3 rounded-xl text-white font-semibold 
+                   bg-gradient-to-r from-purple-500 to-pink-500 shadow-lg 
+                   transition-transform duration-300 ease-in-out hover:scale-110 focus:outline-none focus:ring-2 focus:ring-purple-300">
+      <i data-feather="star"></i>
+      Scale
+    </button>
+
+    <!-- Bounce Button -->
+    <button class="flex items-center gap-2 px-6 py-3 rounded-xl text-white font-semibold 
+                   bg-gradient-to-r from-green-400 to-teal-500 shadow-lg 
+                   transition-transform duration-300 ease-in-out hover:animate-bounce focus:outline-none focus:ring-2 focus:ring-green-300">
+      <i data-feather="smile"></i>
+      Bounce
+    </button>
+
+    <!-- Color Change Button -->
+    <button class="flex items-center gap-2 px-6 py-3 rounded-xl text-white font-semibold 
+                   bg-gradient-to-r from-blue-500 to-indigo-500 shadow-lg border border-blue-700 
+                   transition-colors duration-300 ease-in-out hover:from-yellow-400 hover:to-red-500 focus:outline-none focus:ring-2 focus:ring-blue-300">
+      <i data-feather="heart"></i>
+      Color Change
+    </button>
+  </div>
+
+
+</body>
+</html>
